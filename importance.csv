@@ -1,0 +1,6 @@
+feature,auc_drop
+log_funding,0.164
+market,0.034
+log_days_to_first_funding,0.032
+country_code,0.02
+funding_rounds,0.004
